@@ -158,13 +158,18 @@ To update an existing custom ROM to a newer build of the **same ROM**:
 
 ## Additional stuff
 
+* **No command screen**
+Sometimes when you boot to recovery and you see "no command" screen
+
+- Hold power button for a second and click volume up and you'll enter recovery
+
 * **Fix whatapp?**
 
-* If you've followed other guides regarding fix to whatapp, try this if you are still unable to bypass the download whatapp from official source
+* If you've followed other [guides](https://github.com/yashaswee-exe/AndroidGuides/wiki/Fix-WhatsApp-after-root-or-unlocking-bootloader) regarding fix to whatapp, try this if you are still unable to bypass the download whatapp from official source
 * This is assuming you have play integrity and play integrity related modules installed. (Tricky store, always strong, pif inject,)
 * If your ROM has built in spoofing like how evolutionX
 * Go to tricky store addon in modules or if your ROM provides built in goto "Manage target apps"
-* Select "Leaf" for whatsapp
+* Select "Leaf" for whatsapp app and apply.
 
 ## 🔗 Useful Links
 
